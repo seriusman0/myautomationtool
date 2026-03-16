@@ -1,0 +1,81 @@
+[mysql-dump] [http] [medium] http://rest.vulnweb.com/db.sql [paths="/db.sql"]
+[wordpress-db-exposure] [http] [high] http://rest.vulnweb.com/db.sql [paths="/db.sql"]
+[phpinfo-files] [http] [low] http://rest.vulnweb.com/info.php ["7.1.26"] [paths="/info.php"]
+[aspx-debug-mode] [http] [info] http://testaspnet.vulnweb.com/Foobar-debug.aspx
+[cookies-without-httponly] [javascript] [info] testasp.vulnweb.com ["ASPSESSIONIDAQAAASDD"]
+[cookies-without-secure] [javascript] [info] testasp.vulnweb.com ["ASPSESSIONIDAQAAASDD"]
+[cookies-without-secure] [javascript] [info] testaspnet.vulnweb.com ["ASP","NET_SessionId"]
+[iis-shortname-detect] [http] [info] http://testasp.vulnweb.com/*~1*/a.aspx
+[iis-shortname-detect] [http] [info] http://testasp.vulnweb.com/bemq67hs*~1*/a.aspx
+[iis-shortname-detect] [http] [info] http://testasp.vulnweb.com/*~1*/a.aspx
+[iis-shortname-detect] [http] [info] http://testasp.vulnweb.com/bemq67hs*~1*/a.aspx
+[iis-shortname-detect] [http] [info] http://testasp.vulnweb.com/*~1*/a.aspx
+[waf-detect:aspgeneric] [http] [info] http://testasp.vulnweb.com
+[waf-detect:apachegeneric] [http] [info] http://rest.vulnweb.com
+[waf-detect:aspgeneric] [http] [info] http://testaspnet.vulnweb.com
+[missing-cookie-samesite-strict] [http] [info] http://testasp.vulnweb.com ["ASPSESSIONIDAQAAASDD=EEINECMDDPKGAFDCCLENGDBC; path=/"]
+[tech-detect:dreamweaver] [http] [info] http://testasp.vulnweb.com
+[tech-detect:ms-iis] [http] [info] http://testasp.vulnweb.com
+[tech-detect:google-font-api] [http] [info] http://rest.vulnweb.com
+[tech-detect:php] [http] [info] http://rest.vulnweb.com
+[missing-cookie-samesite-strict] [http] [info] http://testaspnet.vulnweb.com ["ASP.NET_SessionId=ybypi45542d3ta554xyxalfi; path=/; HttpOnly"]
+[tech-detect:microsoft-asp.net] [http] [info] http://testaspnet.vulnweb.com
+[tech-detect:ms-iis] [http] [info] http://testaspnet.vulnweb.com
+[robots-txt-endpoint] [http] [info] http://testasp.vulnweb.com/robots.txt
+[robots-txt-endpoint] [http] [info] http://testaspnet.vulnweb.com/robots.txt
+[missing-sri] [http] [info] http://rest.vulnweb.com/ ["https://fonts.googleapis.com/css?family=Nunito:200,600"]
+[robots-txt] [http] [info] http://testaspnet.vulnweb.com/robots.txt
+[robots-txt] [http] [info] http://testasp.vulnweb.com/robots.txt
+[aspnet-version-detect] [http] [info] http://testaspnet.vulnweb.com ["2.0.50727"]
+[old-copyright] [http] [info] http://testasp.vulnweb.com ["Copyright 2019"]
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:strict-transport-security] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:permissions-policy] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:x-content-type-options] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:referrer-policy] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:clear-site-data] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:missing-content-type] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:content-security-policy] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:x-frame-options] [http] [info] http://testasp.vulnweb.com
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:clear-site-data] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:missing-content-type] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:strict-transport-security] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:content-security-policy] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:permissions-policy] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:x-frame-options] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:x-content-type-options] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:referrer-policy] [http] [info] http://rest.vulnweb.com
+[http-missing-security-headers:referrer-policy] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:permissions-policy] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:x-frame-options] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:x-content-type-options] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:clear-site-data] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:missing-content-type] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:strict-transport-security] [http] [info] http://testaspnet.vulnweb.com
+[http-missing-security-headers:content-security-policy] [http] [info] http://testaspnet.vulnweb.com
+[options-method] [http] [info] http://testaspnet.vulnweb.com ["OPTIONS, TRACE, GET, HEAD, POST"]
+[options-method] [http] [info] http://testasp.vulnweb.com ["OPTIONS, TRACE, GET, HEAD, POST"]
+[options-method] [http] [info] http://rest.vulnweb.com ["GET"]
+[apache-detect] [http] [info] http://rest.vulnweb.com ["Apache/2.4.25 (Debian)"]
+[php-eol:version] [http] [info] http://rest.vulnweb.com ["7.1.26"]
+[php-detect] [http] [info] http://rest.vulnweb.com ["7.1.26"]
+[microsoft-iis-version] [http] [info] http://testasp.vulnweb.com ["Microsoft-IIS/8.5"]
+[microsoft-iis-version] [http] [info] http://testaspnet.vulnweb.com ["Microsoft-IIS/8.5"]
+[spf-record-detect] [dns] [info] testasp.vulnweb.com ["v=spf1 ~all""]
+[txt-fingerprint] [dns] [info] testasp.vulnweb.com [""v=spf1 ~all"",""google-site-verification:9QFopDZwL4Fw1z9RU7_L1QQqIpeZNgyuufqN44mRG8w""]
+[caa-fingerprint] [dns] [info] testasp.vulnweb.com
+[caa-fingerprint] [dns] [info] testaspnet.vulnweb.com
+[caa-fingerprint] [dns] [info] rest.vulnweb.com
+[spf-record-detect] [dns] [info] testaspnet.vulnweb.com ["v=spf1 ~all""]
+[txt-fingerprint] [dns] [info] testaspnet.vulnweb.com [""v=spf1 ~all"",""google-site-verification:0I73u7E64LVLWuS-nT9ssWHaHOI36n65prWVTGJklFo""]

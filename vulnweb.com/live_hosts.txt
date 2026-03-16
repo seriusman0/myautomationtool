@@ -1,0 +1,3 @@
+http://testasp.vulnweb.com
+http://rest.vulnweb.com
+http://testaspnet.vulnweb.com
